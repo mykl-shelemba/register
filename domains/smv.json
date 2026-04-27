@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "mykl-shelemba",
+    "email": "mykhailo.smv@gmail.com"
+  },
+  "records": {
+    "NS": [
+      "algin.ns.cloudflare.com",
+      "rachel.ns.cloudflare.com"
+    ]
+  },
+  "proxied": false
+}
